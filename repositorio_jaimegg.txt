@@ -1,0 +1,135 @@
+Repositorio GitHub:
+
+https://github.com/JaimeGG-DAW/Practica-4
+
+
+2. Identifica en papel, para cada clase:
+a. Nombre de la clase
+b. Atributos con su tipo
+c. Métodos con su nombre, parámetros y tipo de retorno
+d. Relaciones con otras clases (asociación, agregación, composición, herencia)
+
+Nombre: Persona
+
+Atributos:
+- dni : String
+- nombre : String
+- fechaNacimiento : Date
+
+Métodos:
+- getEdad() : int
+
+Relaciones:
+- Herencia con Profesor
+- Herencia con Estudiante
+- Composición con Direccion (domicilio)
+
+
+Nombre: Profesor
+
+Atributos:
+- salario : double
+
+Métodos:
+- asignarCurso(c : Curso)
+
+Relaciones:
+- Hereda de Persona
+- Asociación con Curso
+
+
+Nombre: Estudiante
+
+Atributos:
+- repetidor : bool
+
+Métodos:
+- inscribirse(c : Curso) : Matricula
+
+Relaciones:
+- Hereda de Persona
+- Asociación con Matricula
+
+
+Nombre: Direccion
+
+Atributos:
+- calle : String
+- numero : int
+- ciudad : String
+
+Métodos:
+- Ninguno
+
+Relaciones:
+- Composición con Persona
+
+
+Nombre: Curso
+
+Atributos:
+- codigo : String
+- nombre : String
+- cupoMaximo : int
+
+Métodos:
+- inscribir(e : Estudiante) : Matricula
+
+Relaciones:
+- Asociación con Profesor
+- Asociación con Departamento
+- Asociación con Matricula
+- Composición con Horario
+
+
+Nombre: Matricula
+
+Atributos:
+- fecha : Date
+- notaFinal : double
+
+Métodos:
+- calcularNotaFinal() : double
+
+Relaciones:
+- Asociación con Estudiante
+- Asociación con Curso
+
+
+Nombre: Horario
+
+Atributos:
+- diaSemana : String
+- horaInicio : Time
+- horaFin : Time
+
+Métodos:
+- Ninguno
+
+Relaciones:
+- Composición con Curso
+
+
+Nombre: Departamento
+
+Atributos:
+- nombre : String
+
+Métodos:
+- Ninguno
+
+Relaciones:
+- Asociación con Curso
+- Composición con Universidad
+
+
+Nombre: Universidad
+
+Atributos:
+- nombre : String
+
+Métodos:
+- Ninguno
+
+Relaciones:
+- Composición con Departamento
